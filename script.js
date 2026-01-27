@@ -72,7 +72,8 @@ const translations = {
         'footer-quick-links': 'Быстрые ссылки',
         'footer-contact': 'Контакты',
         'footer-follow': 'Следите за нами',
-        'footer-rights': 'Все права защищены.'
+        'footer-rights': 'Все права защищены.',
+        'footer-director': 'Директор и основатель компании: Алимбаев Элбек'
     },
     uz: {
         'nav-home': 'Bosh sahifa',
@@ -146,7 +147,8 @@ const translations = {
         'footer-quick-links': 'Tezkor havolalar',
         'footer-contact': 'Aloqa',
         'footer-follow': 'Bizni kuzatib boring',
-        'footer-rights': 'Barcha huquqlar himoyalangan.'
+        'footer-rights': 'Barcha huquqlar himoyalangan.',
+        'footer-director': 'Rahbar va asoschisi: Alimbayev Elbek'
     }
 };
 
